@@ -1,2 +1,6 @@
 build/
+dist/
 .vscode/
+windows/UxPlayTray/bin/
+windows/UxPlayTray/obj/
+.deps/
